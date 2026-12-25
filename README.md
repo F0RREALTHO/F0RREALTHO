@@ -2,6 +2,7 @@
 <p align="center">I compete in C++ and build tools for programmers and contest organizers.</p>
 <p align="center"><strong>700+ DSA problems solved</strong> across LeetCode, Codeforces, AtCoder, and more.</p>
 <p align="center">
+  <a href="https://karyam.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://github.com/F0RREALTHO/competitive-programming"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-161B22?style=for-the-badge&logo=codeforces&logoColor=1F8ACB"></a>
   <a href="https://github.com/F0RREALTHO/LeetCode"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116"></a>
   <a href="https://github.com/F0RREALTHO?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF"></a>
