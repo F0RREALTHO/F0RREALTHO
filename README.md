@@ -1,24 +1,38 @@
-<h1 align="center">Hi, I’m Kartikeya 👋</h1>
-<p align="center">I compete in C++ and build tools for programmers and contest organizers.</p>
-<p align="center"><strong>700+ DSA problems solved</strong> across LeetCode, Codeforces, AtCoder, and more.</p>
+<a href="https://karyam.is-a.dev/"><img width="100%" src="https://raw.githubusercontent.com/F0RREALTHO/F0RREALTHO/artwork/header.svg" alt="Kartikeya Aryam • Competitive programmer and software developer • SVNIT Surat"></a>
+
 <p align="center">
-  <a href="https://karyam.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://github.com/F0RREALTHO/competitive-programming"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-161B22?style=for-the-badge&logo=codeforces&logoColor=1F8ACB"></a>
-  <a href="https://github.com/F0RREALTHO/LeetCode"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116"></a>
-  <a href="https://github.com/F0RREALTHO?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF"></a>
+<a href="https://karyam.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/kartikeya-aryam/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
+
+## About me
+
+I study mathematics at **SVNIT Surat** and compete in C++. I build tools for both sides of a contest. My browser extension saves accepted solutions for later review, and my ACM dashboard helps organizers follow each participant’s progress.
+
+**700+ DSA problems solved** across LeetCode, Codeforces, AtCoder, and more. I reached **Expert (1732)** on [Codeforces](https://codeforces.com/profile/forrealtho).
+
+[Codeforces solutions](https://github.com/F0RREALTHO/competitive-programming) &nbsp; · &nbsp; [LeetCode solutions](https://github.com/F0RREALTHO/LeetCode)
+
+## Featured projects
+
+| Project | What you can do | Try it |
+| :--- | :--- | :--- |
+| [**Codeforces → GitHub**](https://github.com/F0RREALTHO/codeforces-github-sync) | Save accepted submissions to a GitHub repository automatically. | [Firefox](https://addons.mozilla.org/en-US/firefox/addon/codeforces-github-sync/) · [Edge](https://microsoftedge.microsoft.com/addons/detail/codeforces-%E2%86%92-github-sync/jpenndpejbklhljfpghhddiiolhikdgk) |
+| [**ACM Contest Review**](https://github.com/F0RREALTHO/acm-contest-review) | Review HackerRank submissions and publish a live leaderboard. | [Demo](https://acm-contest-review.vercel.app/) |
+| [**BunkMate**](https://github.com/F0RREALTHO/BunkMate) | See how missing the next class would affect your attendance. | [Demo](https://bunkkmate.vercel.app/) |
+| [**InSpend**](https://github.com/F0RREALTHO/inSpe) | Track expenses offline and sort transactions from SMS alerts. | [Overview](https://github.com/F0RREALTHO/inSpe#readme) |
+
+[Browse all repositories →](https://github.com/F0RREALTHO?tab=repositories)
 
 ## Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,ts,js,react,spring,prisma&theme=dark" height="42" alt="C++, Java, TypeScript, JavaScript, React, Spring Boot, Prisma" title="C++, Java, TypeScript, JavaScript, React, Spring Boot, Prisma"><br>
-  <img src="https://skillicons.dev/icons?i=postgres,firebase,git,github,linux,docker,vercel&theme=dark" height="42" alt="PostgreSQL, Firebase, Git, GitHub, Linux, Docker, Vercel" title="PostgreSQL, Firebase, Git, GitHub, Linux, Docker, Vercel">
-</p>
-
-## Selected projects
-
-| Project | What it does |
+| Area | Tools |
 | :--- | :--- |
-| [**ACM Contest Review**](https://github.com/F0RREALTHO/acm-contest-review) | Review HackerRank submissions, track progress and publish contest results. |
-| [**Codeforces → GitHub**](https://github.com/F0RREALTHO/codeforces-github-sync) | Sync accepted Codeforces submissions to a GitHub repository automatically. |
-| [**InSpend**](https://github.com/F0RREALTHO/inSpe) | Track expenses offline and categorize transactions from SMS alerts with React Native and Firebase. |
+| **Languages** | <img height="33" src="https://skillicons.dev/icons?i=cpp,java,ts,js&theme=dark" alt="C++, Java, TypeScript, JavaScript" title="C++, Java, TypeScript, JavaScript"> |
+| **Web & backend** | <img height="33" src="https://skillicons.dev/icons?i=react,spring,nodejs,express&theme=dark" alt="React, Spring Boot, Node.js, Express" title="React, Spring Boot, Node.js, Express"> |
+| **Data** | <img height="33" src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,firebase&theme=dark" alt="PostgreSQL, Prisma, MongoDB, Firebase" title="PostgreSQL, Prisma, MongoDB, Firebase"> |
+| **Development** | <img height="33" src="https://skillicons.dev/icons?i=git,github,linux,docker,vercel&theme=dark" alt="Git, GitHub, Linux, Docker, Vercel" title="Git, GitHub, Linux, Docker, Vercel"> |
+
+## GitHub activity
+
+<img width="100%" src="https://raw.githubusercontent.com/F0RREALTHO/F0RREALTHO/artwork/activity.svg?v=1" alt="Contributions, current streak and longest streak over the last 365 days, with an animated snake tracing the contribution calendar">
