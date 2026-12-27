@@ -9,7 +9,7 @@
 
 I study mathematics at **SVNIT Surat** and compete in C++. I build tools for both sides of a contest. My browser extension saves accepted solutions for later review, and my ACM dashboard helps organizers follow each participant’s progress.
 
-**700+ DSA problems solved** across LeetCode, Codeforces, AtCoder, and more. I reached **Expert (1732)** on [Codeforces](https://codeforces.com/profile/forrealtho).
+**700+ DSA problems solved** across [LeetCode](https://leetcode.com/u/forrealtho/), [Codeforces](https://codeforces.com/profile/forrealtho), [AtCoder](https://atcoder.jp/users/forrealtho), and more. My peak Codeforces rating is **1732 (Expert)**.
 
 [Codeforces solutions](https://github.com/F0RREALTHO/competitive-programming) &nbsp; · &nbsp; [LeetCode solutions](https://github.com/F0RREALTHO/LeetCode)
 
