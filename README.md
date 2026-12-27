@@ -1,4 +1,4 @@
-<a href="https://karyam.is-a.dev/"><img width="100%" src="https://raw.githubusercontent.com/F0RREALTHO/F0RREALTHO/artwork/header.svg" alt="Kartikeya Aryam • Competitive programmer and software developer • SVNIT Surat"></a>
+<a href="https://karyam.is-a.dev/"><img width="100%" src="https://cdn.jsdelivr.net/gh/F0RREALTHO/F0RREALTHO@ac6338d3505ba281d6263408ca05260ba42ddf76/header.svg" alt="Kartikeya Aryam • Competitive programmer and software developer"></a>
 
 <p align="center">
 <a href="https://karyam.is-a.dev/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -26,13 +26,9 @@ I study mathematics at **SVNIT Surat** and compete in C++. I build tools for bot
 
 ## Tech stack
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | <img height="33" src="https://skillicons.dev/icons?i=cpp,java,ts,js&theme=dark" alt="C++, Java, TypeScript, JavaScript" title="C++, Java, TypeScript, JavaScript"> |
-| **Web & backend** | <img height="33" src="https://skillicons.dev/icons?i=react,spring,nodejs,express&theme=dark" alt="React, Spring Boot, Node.js, Express" title="React, Spring Boot, Node.js, Express"> |
-| **Data** | <img height="33" src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,firebase&theme=dark" alt="PostgreSQL, Prisma, MongoDB, Firebase" title="PostgreSQL, Prisma, MongoDB, Firebase"> |
-| **Development** | <img height="33" src="https://skillicons.dev/icons?i=git,github,linux,docker,vercel&theme=dark" alt="Git, GitHub, Linux, Docker, Vercel" title="Git, GitHub, Linux, Docker, Vercel"> |
-
-## GitHub activity
-
-<img width="100%" src="https://raw.githubusercontent.com/F0RREALTHO/F0RREALTHO/artwork/activity.svg?v=1" alt="Contributions, current streak and longest streak over the last 365 days, with an animated snake tracing the contribution calendar">
+<p align="center">
+  <img width="49%" src="https://cdn.jsdelivr.net/gh/F0RREALTHO/F0RREALTHO@ac6338d3505ba281d6263408ca05260ba42ddf76/stack-1.svg" alt="Languages — C++, Java, TypeScript, JavaScript">
+  <img width="49%" src="https://cdn.jsdelivr.net/gh/F0RREALTHO/F0RREALTHO@ac6338d3505ba281d6263408ca05260ba42ddf76/stack-2.svg" alt="Web and backend — React, Spring Boot, Node.js, Express"><br>
+  <img width="49%" src="https://cdn.jsdelivr.net/gh/F0RREALTHO/F0RREALTHO@ac6338d3505ba281d6263408ca05260ba42ddf76/stack-3.svg" alt="Data — PostgreSQL, Prisma, MongoDB, Firebase">
+  <img width="49%" src="https://cdn.jsdelivr.net/gh/F0RREALTHO/F0RREALTHO@ac6338d3505ba281d6263408ca05260ba42ddf76/stack-4.svg" alt="Development — Git, GitHub, Linux, Docker, Vercel">
+</p>
