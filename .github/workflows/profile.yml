@@ -1,0 +1,70 @@
+name: Profile artwork
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 3 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency: profile-artwork
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render profile graphics from GitHub contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='{user(login:"F0RREALTHO"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}' > "$RUNNER_TEMP/calendar.json"
+          git fetch origin refs/heads/artwork:refs/remotes/origin/artwork || git switch --orphan artwork
+          if git show-ref --verify --quiet refs/remotes/origin/artwork; then git switch -c artwork origin/artwork; fi
+          python3 - <<'PY'
+          import datetime as dt, json, os
+          weeks=json.load(open(os.environ['RUNNER_TEMP']+'/calendar.json'))['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+          today=dt.datetime.now(dt.timezone.utc).date()
+          days={dt.date.fromisoformat(d['date']):d['contributionCount'] for w in weeks for d in w['contributionDays']}
+          assert len(days)>350
+          counts=[days[today-dt.timedelta(days=i)] for i in range(365)]
+          runs=''.join('1' if n else '0' for n in counts).split('0')
+          streak=len(runs[0] or runs[1])
+          def canvas(h):
+              return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {h}" width="900" height="{h}" font-family="DejaVu Sans, sans-serif"><rect width="900" height="{h}" rx="16" fill="#08172e"/>'
+          def label(x,y,s,size,color='#eff7ff',anchor='middle'):
+              return f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" font-weight="600" fill="{color}">{s}</text>'
+          card=canvas(244)
+          for x,(n,title) in zip([150,450,750],[(sum(counts),'Contributions'),(streak,'Current streak · days'),(max(map(len,runs)),'Longest streak · days')]):
+              card+=label(x,47,n,34,'#6cd7ff')+label(x,74,title,16)
+          start=today-dt.timedelta(days=364)
+          start-=dt.timedelta(days=(start.weekday()+1)%7)
+          route=[]
+          for col in range(53):
+              for row in (range(7) if col%2==0 else reversed(range(7))):
+                  day=start+dt.timedelta(days=7*col+row)
+                  if day>today: continue
+                  x,y=34+16*col,102+16*row
+                  n=days.get(day,0) if day>today-dt.timedelta(days=365) else 0
+                  color=['#142e50','#164d9e','#216bea','#349efe','#78e3ff'][sum(n>=v for v in (1,3,6,10))]
+                  card+=f'<rect x="{x-6}" y="{y-6}" width="13" height="13" rx="3" fill="{color}"/>'
+                  route.append(f'{x},{y}')
+          path='M'+' L'.join(route)+' V216 H34 Z'
+          card+='<style>@media(prefers-reduced-motion:reduce){g{display:none}}</style><g>'
+          for i in range(9, -1, -1):
+              card+=f'<circle r="6" fill="white" opacity="{1-i*.095:.3f}"><animateMotion dur="36s" begin="{-1+i*.072}s" repeatCount="indefinite" path="{path}"/></circle>'
+          card+='</g>'+label(450,234,'Last 365 days  ·  '+today.strftime('%d %b %Y')+' UTC',13,'#94b8df')
+          open('activity.svg','w').write(card+'</svg>')
+          hero=canvas(180)
+          for i in range(14):
+              hero+=f'<path d="M510 {185+i*7} C650 {170-i*16},730 {230-i*7},940 {10-i*10}" stroke="#287bff" stroke-width="2" fill="none" opacity="{.25+i*.05}"/>'
+          hero+=label(42,45,'F0RREALTHO   /   SVNIT SURAT',15,'#74d9ff','start')+label(40,101,'Kartikeya Aryam',52,'#f0f7ff','start')
+          hero+='<style>@keyframes type{0%,100%{width:0}38%,87%{width:385px}}#mask{animation:type 6s steps(30) infinite}@media(prefers-reduced-motion:reduce){#mask{animation:none}}</style><clipPath id="reveal"><rect id="mask" width="400" height="180"/></clipPath><g transform="translate(42 0)" clip-path="url(#reveal)"><text y="144" font-family="monospace" font-size="20" fill="#65caff">&gt; Competitive programmer<animate attributeName="opacity" values="1;0" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text><text y="144" font-family="monospace" font-size="20" fill="#65caff" opacity="0">&gt; Software developer<animate attributeName="opacity" values="0;1" calcMode="discrete" dur="12s" repeatCount="indefinite"/></text></g>'
+          open('header.svg','w').write(hero+'</svg>')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity.svg header.svg
+          git diff --cached --quiet || git commit -m 'Refresh profile graphics'
+          git push origin HEAD:artwork
